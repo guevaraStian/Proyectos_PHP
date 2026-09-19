@@ -40,7 +40,7 @@ git clone https://github.com/guevaraStian/CRUD_Php_MySql.git
 cd CRUD_Php_MySql
 git push origin master
 ```
-Para ejecutar el codigo se puede descargar los archivos en un servidor y luego ingresar el link con el puerto en el navegador, dependiendo de en que puerto este corriendo el software.
+Para ejecutar el codigo se puede descargar los archivos en un servidor y luego ingresar el link con el puerto en el navegador, dependiendo de en que puerto este corriendo el software, se pone en el navegador la siguiente ruta.
 ```Pagina web
 localhost:8000
 ```
